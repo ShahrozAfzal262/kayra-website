@@ -168,18 +168,18 @@ export const SLIDES = [
     position: '38% 0%',
   },
   {
-    eyebrow: 'Bridal Edit',
-    title: ['Timeless', 'Elegance'],
-    text: 'Hand-finished embroidery, rich velvets and heirloom details made for your happiest days.',
-    productId: 'mehroon-velvet-bridal-gharara',
-    position: '50% 16%',
+    eyebrow: 'Emerald Edit',
+    title: ['Shades of', 'Green'],
+    text: 'Sequinned shararas with scalloped gold borders. Easy to wear, made to dance in.',
+    productId: 'bottle-green-sharara',
+    position: '50% 4%',
   },
   {
-    eyebrow: 'Luxury Formals',
-    title: ['Grace in', 'Every Detail'],
-    text: 'Organza, sequins and tilla work, made for walimas, receptions and evenings to remember.',
-    productId: 'aqua-organza-luxury-formal',
-    position: '50% 6%',
+    eyebrow: 'Nikkah & Dholki',
+    title: ['Timeless', 'Zardozi'],
+    text: 'Rich green silk with hand-worked zardozi necklines, styled with a soft organza dupatta.',
+    productId: 'zardozi-green-kurta-set',
+    position: '50% 4%',
   },
 ]
 
