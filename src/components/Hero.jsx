@@ -20,7 +20,12 @@ function Hero({ path }) {
         return (
           <div key={i} className={i === active ? 'slide active' : 'slide'} aria-hidden={i !== active}>
             <a href={to.product(product.id)} className="hero-media" tabIndex={i === active ? 0 : -1} aria-label={product.name}>
-              <img src={product.image} alt="" style={{ objectPosition: s.position }} />
+              <img
+                src={product.image}
+                alt=""
+                className={s.fit === 'full' ? 'full' : undefined}
+                style={s.position ? { objectPosition: s.position } : undefined}
+              />
             </a>
             <div className="hero-copy">
               <span className="eyebrow"><i />{s.eyebrow}</span>

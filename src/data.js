@@ -172,14 +172,14 @@ export const SLIDES = [
     title: ['Shades of', 'Green'],
     text: 'Sequinned shararas with scalloped gold borders. Easy to wear, made to dance in.',
     productId: 'bottle-green-sharara',
-    position: '50% 4%',
+    fit: 'full',
   },
   {
     eyebrow: 'Nikkah & Dholki',
     title: ['Timeless', 'Zardozi'],
     text: 'Rich green silk with hand-worked zardozi necklines, styled with a soft organza dupatta.',
     productId: 'zardozi-green-kurta-set',
-    position: '50% 4%',
+    fit: 'full',
   },
 ]
 

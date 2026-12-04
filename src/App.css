@@ -1603,3 +1603,26 @@
     padding: 10px 0;
   }
 }
+
+/* Hero slides with small source photos: show the whole figure at its
+   natural proportions (less upscaling = sharper) and fade the photo's
+   edges and bottom watermark into the brown backdrop. */
+.hero-media img.full {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: auto;
+  height: 104%;
+  margin: 0 auto;
+  object-fit: fill;
+  filter: contrast(1.04) saturate(1.06);
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent 0%, #000 20%, #000 80%, transparent 100%),
+    linear-gradient(180deg, #000 80%, transparent 97%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent 0%, #000 20%, #000 80%, transparent 100%),
+    linear-gradient(180deg, #000 80%, transparent 97%);
+  mask-composite: intersect;
+}
