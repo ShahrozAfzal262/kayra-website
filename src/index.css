@@ -1,0 +1,56 @@
+:root {
+  --cream: #fbf4ec;
+  --cream-2: #f5e9dc;
+  --brown-900: #3a2416;
+  --brown-700: #6b4429;
+  --brown-500: #a06a3f;
+  --gold: #d9a441;
+  --ink: #221a14;
+  --muted: #7d6b5d;
+  --line: #eadccd;
+  --sale: #c0532f;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: clip;
+  margin: 0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  margin: 0;
+}
