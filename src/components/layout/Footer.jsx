@@ -1,5 +1,5 @@
-import { to } from '../../router/paths'
-import './Footer.css'
+import { to } from '../../js/paths'
+import '../../styles/Footer.css'
 
 const YEAR = new Date().getFullYear()
 

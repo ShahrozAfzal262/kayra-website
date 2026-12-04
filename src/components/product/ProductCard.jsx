@@ -1,8 +1,8 @@
 import Icon from '../ui/Icon'
-import { discountOf, formatPrice } from '../../utils/format'
-import { to } from '../../router/paths'
-import { useStore } from '../../store/StoreContext'
-import './ProductCard.css'
+import { discountOf, formatPrice } from '../../js/format'
+import { to } from '../../js/paths'
+import { useStore } from '../../js/StoreContext'
+import '../../styles/ProductCard.css'
 
 function ProductCard({ product: p }) {
   const { wish, toggleWish, addToCart } = useStore()

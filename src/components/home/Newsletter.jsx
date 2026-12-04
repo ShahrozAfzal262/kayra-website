@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Icon from '../ui/Icon'
-import './Newsletter.css'
+import '../../styles/Newsletter.css'
 
 function Newsletter() {
   const [done, setDone] = useState(false)

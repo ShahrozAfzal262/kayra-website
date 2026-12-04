@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import Header from '../layout/Header'
 import Icon from '../ui/Icon'
-import { SLIDES } from '../../data/home'
-import { findProduct } from '../../data/products'
-import { to } from '../../router/paths'
-import './Hero.css'
+import { SLIDES } from '../../js/home'
+import { findProduct } from '../../js/products'
+import { to } from '../../js/paths'
+import '../../styles/Hero.css'
 
 const SLIDE_MS = 6000
 const pad = (n) => String(n).padStart(2, '0')

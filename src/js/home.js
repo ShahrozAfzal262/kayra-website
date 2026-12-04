@@ -1,4 +1,4 @@
-import { img } from '../utils/images'
+import { img } from './images'
 
 // Home page content: hero slides, features row, category cards and featured arrivals
 export const SLIDES = [

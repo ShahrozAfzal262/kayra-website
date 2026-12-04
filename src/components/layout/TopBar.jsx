@@ -1,6 +1,6 @@
 import Icon from '../ui/Icon'
-import { to } from '../../router/paths'
-import './TopBar.css'
+import { to } from '../../js/paths'
+import '../../styles/TopBar.css'
 
 function TopBar() {
   return (

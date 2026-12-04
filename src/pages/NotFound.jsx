@@ -1,7 +1,7 @@
 import PageBanner from '../components/layout/PageBanner'
 import EmptyState from '../components/ui/EmptyState'
-import { PAGE_IMAGES } from '../data/pages'
-import { to } from '../router/paths'
+import { PAGE_IMAGES } from '../js/pages'
+import { to } from '../js/paths'
 
 function NotFound({ path }) {
   return (

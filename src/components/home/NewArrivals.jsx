@@ -1,9 +1,9 @@
 import Icon from '../ui/Icon'
 import ProductGrid from '../product/ProductGrid'
-import { HOME_ARRIVALS } from '../../data/home'
-import { findProduct } from '../../data/products'
-import { to } from '../../router/paths'
-import './NewArrivals.css'
+import { HOME_ARRIVALS } from '../../js/home'
+import { findProduct } from '../../js/products'
+import { to } from '../../js/paths'
+import '../../styles/NewArrivals.css'
 
 const products = HOME_ARRIVALS.map(findProduct)
 

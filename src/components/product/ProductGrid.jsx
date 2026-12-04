@@ -1,5 +1,5 @@
 import ProductCard from './ProductCard'
-import './ProductGrid.css'
+import '../../styles/ProductGrid.css'
 
 // spacing: 'padded' (below a toolbar) or 'padded-top' (straight after the banner)
 function ProductGrid({ products, spacing }) {

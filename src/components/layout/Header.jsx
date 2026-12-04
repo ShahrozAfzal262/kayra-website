@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import Icon from '../ui/Icon'
-import { NAV } from '../../data/navigation'
-import { to } from '../../router/paths'
-import { useStore } from '../../store/StoreContext'
-import './Header.css'
+import { NAV } from '../../js/navigation'
+import { to } from '../../js/paths'
+import { useStore } from '../../js/StoreContext'
+import '../../styles/Header.css'
 
 function Header({ path }) {
   const [open, setOpen] = useState(false)

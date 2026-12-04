@@ -1,4 +1,4 @@
-import './QuantityStepper.css'
+import '../../styles/QuantityStepper.css'
 
 // − 1 + control. `min` is the lowest value the minus button can reach.
 function QuantityStepper({ value, onChange, min = 1 }) {

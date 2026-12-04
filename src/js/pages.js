@@ -1,4 +1,4 @@
-import { img } from '../utils/images'
+import { img } from './images'
 
 // Help pages (#/page/<key>)
 export const INFO_PAGES = {

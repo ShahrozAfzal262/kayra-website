@@ -1,5 +1,5 @@
-import { img } from '../utils/images'
-import { discountOf } from '../utils/format'
+import { img } from './images'
+import { discountOf } from './format'
 
 // One entry per shop page (#/shop/<key>): banner text, banner image and which products it shows
 export const COLLECTIONS = {

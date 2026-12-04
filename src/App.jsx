@@ -8,8 +8,8 @@ import Wishlist from './pages/Wishlist'
 import Account from './pages/Account'
 import Info from './pages/Info'
 import NotFound from './pages/NotFound'
-import StoreProvider from './store/StoreProvider'
-import { useRoute } from './router/useRoute'
+import StoreProvider from './components/store/StoreProvider'
+import { useRoute } from './js/useRoute'
 
 // Picks the page for the current URL, e.g. "/shop/bridal" -> <Collection slug="bridal" />
 function Page({ path }) {

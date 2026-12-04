@@ -1,7 +1,7 @@
 import Icon from '../ui/Icon'
-import { CATEGORIES } from '../../data/home'
-import { to } from '../../router/paths'
-import './Categories.css'
+import { CATEGORIES } from '../../js/home'
+import { to } from '../../js/paths'
+import '../../styles/Categories.css'
 
 function Categories() {
   return (

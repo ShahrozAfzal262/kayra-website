@@ -1,10 +1,10 @@
 import PageBanner from '../components/layout/PageBanner'
 import ProductGrid from '../components/product/ProductGrid'
 import EmptyState from '../components/ui/EmptyState'
-import { findProduct } from '../data/products'
-import { PAGE_IMAGES } from '../data/pages'
-import { to } from '../router/paths'
-import { useStore } from '../store/StoreContext'
+import { findProduct } from '../js/products'
+import { PAGE_IMAGES } from '../js/pages'
+import { to } from '../js/paths'
+import { useStore } from '../js/StoreContext'
 
 function Wishlist({ path }) {
   const { wish } = useStore()

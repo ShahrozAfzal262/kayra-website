@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { StoreContext } from './StoreContext'
-import Toast from '../components/ui/Toast'
+import { StoreContext } from '../../js/StoreContext'
+import Toast from '../ui/Toast'
 
 // Read a saved value from the browser, falling back if missing or corrupt
 const load = (key, fallback) => {

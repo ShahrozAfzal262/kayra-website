@@ -1,4 +1,4 @@
-import { img } from '../utils/images'
+import { img } from './images'
 
 export const PRODUCTS = [
   {

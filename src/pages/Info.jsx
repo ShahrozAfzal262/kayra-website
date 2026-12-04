@@ -1,8 +1,8 @@
 import PageBanner from '../components/layout/PageBanner'
 import NotFound from './NotFound'
-import { INFO_PAGES } from '../data/pages'
-import { to } from '../router/paths'
-import './Info.css'
+import { INFO_PAGES } from '../js/pages'
+import { to } from '../js/paths'
+import '../styles/Info.css'
 
 function Info({ slug, path }) {
   const page = INFO_PAGES[slug]

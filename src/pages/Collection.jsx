@@ -4,11 +4,11 @@ import ProductGrid from '../components/product/ProductGrid'
 import EmptyState from '../components/ui/EmptyState'
 import Icon from '../components/ui/Icon'
 import NotFound from './NotFound'
-import { COLLECTIONS } from '../data/collections'
-import { NAV } from '../data/navigation'
-import { PRODUCTS } from '../data/products'
-import { to } from '../router/paths'
-import './Collection.css'
+import { COLLECTIONS } from '../js/collections'
+import { NAV } from '../js/navigation'
+import { PRODUCTS } from '../js/products'
+import { to } from '../js/paths'
+import '../styles/Collection.css'
 
 const SORTS = {
   featured: () => 0,

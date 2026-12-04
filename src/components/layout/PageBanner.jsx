@@ -1,7 +1,7 @@
 import Header from './Header'
-import { PRODUCTS } from '../../data/products'
-import { to } from '../../router/paths'
-import './PageBanner.css'
+import { PRODUCTS } from '../../js/products'
+import { to } from '../../js/paths'
+import '../../styles/PageBanner.css'
 
 // Photos that need their side collage cropped are flagged on the product that uses them
 const needsCrop = (image) => PRODUCTS.some((p) => p.image === image && p.cropRight)

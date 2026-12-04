@@ -1,6 +1,6 @@
 import Icon from '../ui/Icon'
-import { FEATURES } from '../../data/home'
-import './Features.css'
+import { FEATURES } from '../../js/home'
+import '../../styles/Features.css'
 
 function Features() {
   return (

@@ -1,4 +1,4 @@
-import './EmptyState.css'
+import '../../styles/EmptyState.css'
 
 // Centered message with a call to action, for empty bags, wishlists and searches
 function EmptyState({ title, text, children }) {
