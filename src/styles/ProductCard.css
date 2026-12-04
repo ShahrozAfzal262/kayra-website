@@ -85,9 +85,9 @@
 /* ---------- Name & price ---------- */
 .product h3 {
   font-family: var(--sans);
-  font-size: 14px;
-  font-weight: 500;
-  margin: 14px 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 12px 0 6px;
 }
 
 .product h3 a:hover {
@@ -96,7 +96,7 @@
 
 .price {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   flex-wrap: wrap;
   gap: 8px;
   font-size: 14px;
@@ -107,10 +107,19 @@
   font-size: 12px;
 }
 
+.price strong {
+  font-weight: 700;
+}
+
+/* Discount tag: small peach box */
 .price span {
-  color: var(--sale);
-  font-size: 11px;
-  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #fde3cf;
+  color: #d0642a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 /* Product photos with a white frame and side collage (k5): zoom past both.

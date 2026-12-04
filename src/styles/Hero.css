@@ -1,6 +1,6 @@
 .hero {
   position: relative;
-  height: clamp(560px, 50vw, 680px);
+  height: clamp(560px, 58vw, 820px);
   border-radius: 28px;
   overflow: hidden;
   background:

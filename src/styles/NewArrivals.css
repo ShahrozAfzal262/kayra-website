@@ -1,8 +1,8 @@
 .arrivals {
   display: grid;
-  grid-template-columns: 260px 1fr;
-  gap: 36px;
-  padding: 60px 0;
+  grid-template-columns: 230px 1fr;
+  gap: 28px;
+  padding: 36px 0 48px;
 }
 
 .arrivals > * {
@@ -10,7 +10,7 @@
 }
 
 .arrivals-intro h2 {
-  font-size: 52px;
+  font-size: 46px;
   line-height: 1.05;
   margin: 14px 0 16px;
 }
@@ -35,4 +35,15 @@
   .arrivals-intro h2 {
     font-size: 40px;
   }
+}
+
+/* Home cards: near-square photos on a peach backdrop, as in the design */
+.arrivals .product-grid {
+  gap: 24px 16px;
+}
+
+.arrivals .product-img {
+  aspect-ratio: 1 / 1.04;
+  border-radius: 12px;
+  background: #f6d8bd;
 }

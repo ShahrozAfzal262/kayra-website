@@ -1,7 +1,8 @@
 .topbar {
-  max-width: 1320px;
+  width: calc(100% - 48px);
+  max-width: 1272px;
   margin: 0 auto;
-  padding: 14px 24px 10px;
+  padding: 16px 0 14px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -35,7 +36,7 @@
 }
 
 @media (max-width: 680px) {
-  .topbar span {
-    display: none;
+  .topbar {
+    width: calc(100% - 20px);
   }
 }

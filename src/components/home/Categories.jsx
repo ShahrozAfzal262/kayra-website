@@ -13,7 +13,7 @@ function Categories() {
             <h3>{c.title}</h3>
             <span>{c.text}</span>
           </div>
-          <span className="cat-arrow"><Icon name="arrowUp" size={16} /></span>
+          <span className="cat-arrow"><Icon name="arrow" size={15} /></span>
         </a>
       ))}
     </section>

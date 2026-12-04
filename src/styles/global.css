@@ -5,6 +5,8 @@
    ========================================================== */
 
 :root {
+  --peach: #f9e1ca;
+  --paper: #fffaf5;
   --cream: #fbf4ec;
   --cream-2: #f5e9dc;
   --brown-900: #3a2416;
@@ -37,7 +39,7 @@ body {
   margin: 0;
   font-family: var(--sans);
   color: var(--ink);
-  background: var(--cream);
+  background: var(--peach);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -64,11 +66,27 @@ h3 {
   margin: 0;
 }
 
-/* ---------- Page container ---------- */
+/* ---------- Page container ----------
+   The whole site sits as one white card on a peach background,
+   with the hero (or the page banner) forming its top. */
 .page {
-  max-width: 1320px;
-  margin: 0 auto;
-  padding: 0 24px;
+  width: calc(100% - 48px);
+  max-width: 1272px;
+  margin: 0 auto 40px;
+  padding-bottom: 8px;
+  background: var(--paper);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px -30px rgba(120, 70, 30, 0.35);
+}
+
+.page > * {
+  margin-inline: clamp(16px, 3vw, 40px);
+}
+
+.page > .hero,
+.page > .banner,
+.page > .lightbox {
+  margin-inline: 0;
 }
 
 /* ---------- Brand ---------- */
@@ -182,7 +200,8 @@ h3 {
 /* ---------- Responsive ---------- */
 @media (max-width: 680px) {
   .page {
-    padding: 0 12px;
+    width: calc(100% - 20px);
+    border-radius: 22px;
   }
   .btn {
     padding: 12px 18px;

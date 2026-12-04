@@ -1,8 +1,7 @@
 .features {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  padding: 26px 0;
-  border-bottom: 1px solid var(--line);
+  padding: 30px 0 6px;
 }
 
 .feature {
@@ -11,10 +10,6 @@
   justify-content: center;
   gap: 14px;
   min-width: 0;
-}
-
-.feature + .feature {
-  border-left: 1px solid var(--line);
 }
 
 .feature-icon {
@@ -26,24 +21,21 @@
 
 .feature strong {
   display: block;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
 }
 
 .feature small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 11px;
 }
 
-/* Two columns: drop the dividers */
 @media (max-width: 900px) {
   .features {
     grid-template-columns: repeat(2, 1fr);
+    gap: 16px 12px;
   }
-  .feature,
-  .feature + .feature {
-    border-left: 0;
+  .feature {
     justify-content: flex-start;
-    padding: 10px 0;
   }
 }

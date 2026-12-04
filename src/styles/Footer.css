@@ -1,7 +1,11 @@
 .footer {
   background: var(--brown-900);
   color: #e9dccd;
-  padding: 64px max(24px, calc((100vw - 1272px) / 2)) 28px;
+  width: calc(100% - 48px);
+  max-width: 1272px;
+  margin: 0 auto 24px;
+  border-radius: 28px;
+  padding: 56px clamp(24px, 4vw, 56px) 24px;
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1fr;
   gap: 40px;
@@ -53,5 +57,12 @@
   }
   .footer-brand {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  .footer {
+    width: calc(100% - 20px);
+    border-radius: 22px;
   }
 }

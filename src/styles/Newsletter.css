@@ -1,65 +1,110 @@
 .newsletter {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 32px;
-  padding: 48px 56px;
-  margin-bottom: 64px;
-  border-radius: 24px;
-  background: linear-gradient(120deg, var(--cream-2), #f0dcc6);
+  padding: 44px 48px;
+  margin-bottom: 32px;
+  border-radius: 20px;
+  background: #f8eee4;
+}
+
+.newsletter-copy {
+  flex-shrink: 0;
 }
 
 .newsletter h2 {
   font-size: 34px;
-  font-style: italic;
 }
 
 .newsletter p {
   margin: 8px 0 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 13px;
 }
 
+.newsletter .leaf {
+  width: 110px;
+  flex-shrink: 0;
+  color: #c9ab90;
+  opacity: 0.8;
+}
+
+/* White field with a black Subscribe button beside it */
 .newsletter form {
   display: flex;
-  align-items: center;
   gap: 10px;
-  padding: 6px 6px 6px 18px;
-  background: #fff;
-  border-radius: 999px;
-  flex: 0 1 480px;
-  color: var(--muted);
+  flex: 1;
+  margin-left: auto;
+  max-width: 520px;
 }
 
 .newsletter input {
   flex: 1;
   min-width: 0;
-  border: 0;
+  padding: 14px 18px;
+  border: 1px solid #ecdccd;
+  border-radius: 8px;
   outline: 0;
   font: inherit;
-  font-size: 14px;
-  background: none;
+  font-size: 13px;
+  background: #fff;
+}
+
+.newsletter input:focus {
+  border-color: var(--brown-500);
+}
+
+.newsletter button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 8px;
+  background: #1c1410;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.2s;
+}
+
+.newsletter button:hover {
+  background: var(--brown-700);
 }
 
 .newsletter .thanks {
+  margin-left: auto;
   font-family: var(--serif);
   font-size: 20px;
   color: var(--brown-700);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .newsletter {
     flex-direction: column;
     align-items: stretch;
     padding: 36px 28px;
   }
+  .newsletter .leaf {
+    display: none;
+  }
   .newsletter form {
-    flex-basis: auto;
+    margin-left: 0;
+    max-width: none;
   }
 }
 
 @media (max-width: 680px) {
   .newsletter h2 {
     font-size: 26px;
+  }
+  .newsletter form {
+    flex-direction: column;
+  }
+  .newsletter button {
+    justify-content: center;
+    padding: 14px;
   }
 }

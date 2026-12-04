@@ -1,15 +1,15 @@
 .categories {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  padding: 40px 0 20px;
+  gap: 16px;
+  padding: 28px 0 12px;
 }
 
 .cat {
   position: relative;
   aspect-ratio: 6 / 5;
   min-width: 0;
-  border-radius: 20px;
+  border-radius: 16px;
   overflow: hidden;
   color: #fff;
 }
@@ -31,7 +31,9 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, rgba(34, 20, 12, 0.75) 0%, rgba(34, 20, 12, 0) 50%);
+  background:
+    linear-gradient(0deg, rgba(60, 32, 14, 0.78) 0%, rgba(60, 32, 14, 0) 52%),
+    rgba(150, 95, 50, 0.14);
 }
 
 .cat-label {
@@ -43,7 +45,6 @@
 
 .cat-label h3 {
   font-size: 26px;
-  font-style: italic;
 }
 
 .cat-label span {
@@ -56,8 +57,8 @@
   z-index: 1;
   right: 16px;
   bottom: 20px;
-  width: 36px;
-  height: 36px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   background: #fff;
   color: var(--brown-900);
@@ -67,7 +68,7 @@
 }
 
 .cat:hover .cat-arrow {
-  transform: rotate(45deg);
+  transform: translateX(3px);
 }
 
 @media (max-width: 900px) {

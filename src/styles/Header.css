@@ -13,12 +13,14 @@
 /* ---------- Menu links ---------- */
 .nav-links {
   display: flex;
-  gap: 32px;
-  font-size: 14px;
+  gap: 34px;
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.02em;
 }
 
 .nav-links a {
-  opacity: 0.85;
+  opacity: 0.8;
   position: relative;
 }
 
