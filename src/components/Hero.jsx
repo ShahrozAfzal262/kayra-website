@@ -23,7 +23,7 @@ function Hero({ path }) {
               <img
                 src={product.image}
                 alt=""
-                className={s.fit === 'full' ? 'full' : undefined}
+                className={[s.fit === 'full' && 'full', product.cropRight && 'crop-right'].filter(Boolean).join(' ') || undefined}
                 style={s.position ? { objectPosition: s.position } : undefined}
               />
             </a>

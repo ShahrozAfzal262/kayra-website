@@ -168,10 +168,10 @@ export const SLIDES = [
     position: '38% 0%',
   },
   {
-    eyebrow: 'Emerald Edit',
-    title: ['Shades of', 'Green'],
-    text: 'Sequinned shararas with scalloped gold borders. Easy to wear, made to dance in.',
-    productId: 'bottle-green-sharara',
+    eyebrow: 'Mehndi Edit',
+    title: ['Colours of', 'Mehndi'],
+    text: 'Emerald raw silk with a vibrant patchwork hem and a fringed yellow dupatta, full of festive colour.',
+    productId: 'emerald-gharara-set',
     fit: 'full',
   },
   {

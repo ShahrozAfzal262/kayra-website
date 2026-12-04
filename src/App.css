@@ -1626,3 +1626,13 @@
     linear-gradient(180deg, #000 80%, transparent 97%);
   mask-composite: intersect;
 }
+
+/* k5 in the hero: narrow the frame to cut the side collage, and lift it
+   slightly so the photo's white top border sits outside the card */
+.hero-media img.full.crop-right {
+  top: -3%;
+  height: 106%;
+  aspect-ratio: 1 / 2;
+  object-fit: cover;
+  object-position: 3% 0;
+}
