@@ -1,17 +1,26 @@
 import Header from './Header'
 import { PRODUCTS } from '../../js/products'
+import { cutoutOf } from '../../js/images'
 import { to } from '../../js/paths'
 import '../../styles/PageBanner.css'
 
 // Photos that need their side collage cropped are flagged on the product that uses them
 const needsCrop = (image) => PRODUCTS.some((p) => p.image === image && p.cropRight)
 
-// Brown header card for inner pages: menu, breadcrumb, title and the page's photo
+// Brown header card for inner pages: menu, breadcrumb, title and the page's photo.
+// When the photo has a cut-out, the model stands on the plain brown backdrop like the home hero.
 function PageBanner({ path, title, subtitle, crumbs = [], image }) {
+  const cutout = image && cutoutOf(image)
+
   return (
     <section className={image ? 'banner has-image' : 'banner'}>
       <Header path={path} />
-      {image && (
+      {cutout && (
+        <div className="banner-model" key={image}>
+          <img src={cutout} alt="" />
+        </div>
+      )}
+      {image && !cutout && (
         <div className="banner-media" key={image}>
           <img src={image} alt="" className={needsCrop(image) ? 'crop-right' : undefined} />
         </div>

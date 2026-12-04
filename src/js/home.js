@@ -7,21 +7,18 @@ export const SLIDES = [
     title: ['Festive', 'Collection'],
     text: 'Modern ethnic wear for every celebration. Elegant designs, rich fabrics and timeless style.',
     productId: 'haldi-mustard-sharara',
-    position: '38% 0%',
   },
   {
     eyebrow: 'Mehndi Edit',
     title: ['Colours of', 'Mehndi'],
     text: 'Emerald raw silk with a vibrant patchwork hem and a fringed yellow dupatta, full of festive colour.',
     productId: 'emerald-gharara-set',
-    fit: 'full',
   },
   {
     eyebrow: 'Nikkah & Dholki',
     title: ['Timeless', 'Zardozi'],
     text: 'Rich green silk with hand-worked zardozi necklines, styled with a soft organza dupatta.',
     productId: 'zardozi-green-kurta-set',
-    fit: 'full',
   },
 ]
 

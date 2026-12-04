@@ -35,6 +35,8 @@ Then open http://localhost:5173.
 public/
   favicon.svg              KAYRA "K" tab icon
   images/                  Product and banner photos (k1–k6, w1–w3)
+    cutouts/               Same photos with the background removed (model only),
+                           shown on the plain brown / peach backdrops
 
 src/
   main.jsx                 Entry point: loads global styles and mounts <App />
@@ -65,7 +67,7 @@ src/
     useRoute.js            Reads the current URL
     StoreContext.js        useStore() hook for the bag and wishlist
     format.js              Price formatting and discount
-    images.js              Image path helper
+    images.js              Image path helper and cut-out lookup
 ```
 
 ## Common changes

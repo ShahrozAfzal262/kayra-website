@@ -142,3 +142,14 @@
     font-size: 12px;
   }
 }
+
+/* Cut-out model on a plain peach backdrop */
+.product-img {
+  background: radial-gradient(70% 60% at 50% 40%, #fbe6d3 0%, #f3d2b4 100%);
+}
+
+.product-img img.cutout {
+  padding-top: 8%;
+  object-fit: cover;
+  object-position: center top;
+}

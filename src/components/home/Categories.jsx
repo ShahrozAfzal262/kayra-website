@@ -1,6 +1,7 @@
 import Icon from '../ui/Icon'
 import { CATEGORIES } from '../../js/home'
 import { to } from '../../js/paths'
+import { cutoutOf } from '../../js/images'
 import '../../styles/Categories.css'
 
 function Categories() {
@@ -8,7 +9,7 @@ function Categories() {
     <section className="categories">
       {CATEGORIES.map((c) => (
         <a href={to.shop(c.slug)} className="cat" key={c.slug}>
-          <img src={c.image} alt={c.title} loading="lazy" />
+          <img src={cutoutOf(c.image) || c.image} alt={c.title} loading="lazy" />
           <div className="cat-label">
             <h3>{c.title}</h3>
             <span>{c.text}</span>

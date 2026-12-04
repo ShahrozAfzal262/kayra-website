@@ -1,18 +1,25 @@
 import Icon from '../ui/Icon'
 import { discountOf, formatPrice } from '../../js/format'
 import { to } from '../../js/paths'
+import { cutoutOf } from '../../js/images'
 import { useStore } from '../../js/StoreContext'
 import '../../styles/ProductCard.css'
 
 function ProductCard({ product: p }) {
   const { wish, toggleWish, addToCart } = useStore()
   const liked = wish.includes(p.id)
+  const cutout = cutoutOf(p.image)
 
   return (
     <article className="product">
       <div className="product-img">
         <a href={to.product(p.id)} aria-label={p.name}>
-          <img src={p.image} alt={p.name} loading="lazy" className={p.cropRight ? 'crop-right' : undefined} />
+          <img
+            src={cutout || p.image}
+            alt={p.name}
+            loading="lazy"
+            className={cutout ? 'cutout' : p.cropRight ? 'crop-right' : undefined}
+          />
         </a>
         <button
           className={liked ? 'wish on' : 'wish'}

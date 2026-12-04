@@ -4,6 +4,7 @@ import Icon from '../ui/Icon'
 import { SLIDES } from '../../js/home'
 import { findProduct } from '../../js/products'
 import { to } from '../../js/paths'
+import { cutoutOf } from '../../js/images'
 import '../../styles/Hero.css'
 
 const SLIDE_MS = 6000
@@ -23,16 +24,11 @@ function Hero({ path }) {
 
       {SLIDES.map((s, i) => {
         const product = findProduct(s.productId)
-        const imgClass = [s.fit === 'full' && 'full', product.cropRight && 'crop-right'].filter(Boolean).join(' ')
         return (
           <div key={s.productId} className={i === active ? 'slide active' : 'slide'} aria-hidden={i !== active}>
+            {/* Cut-out model standing on the plain brown backdrop */}
             <a href={to.product(product.id)} className="hero-media" tabIndex={i === active ? 0 : -1} aria-label={product.name}>
-              <img
-                src={product.image}
-                alt=""
-                className={imgClass || undefined}
-                style={s.position ? { objectPosition: s.position } : undefined}
-              />
+              <img src={cutoutOf(product.image) || product.image} alt="" />
             </a>
             <div className="hero-copy">
               <span className="eyebrow"><i />{s.eyebrow}</span>
