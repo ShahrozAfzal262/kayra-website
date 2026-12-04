@@ -174,6 +174,13 @@ export const SLIDES = [
     productId: 'mehroon-velvet-bridal-gharara',
     position: '50% 16%',
   },
+  {
+    eyebrow: 'Luxury Formals',
+    title: ['Grace in', 'Every Detail'],
+    text: 'Organza, sequins and tilla work, made for walimas, receptions and evenings to remember.',
+    productId: 'aqua-organza-luxury-formal',
+    position: '50% 6%',
+  },
 ]
 
 export const FEATURES = [

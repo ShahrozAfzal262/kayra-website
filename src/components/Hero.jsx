@@ -35,17 +35,18 @@ function Hero({ path }) {
         )
       })}
       <div className="hero-dots">
-        {SLIDES.map((_, i) => (
-          <button
-            key={i}
-            className={i === active ? 'on' : ''}
-            onClick={() => setActive(i)}
-            aria-label={`Slide ${i + 1}`}
-          >
-            {String(i + 1).padStart(2, '0')}
-          </button>
-        ))}
-        <span className="dots-line"><span style={{ width: `${((active + 1) / SLIDES.length) * 100}%` }} /></span>
+        <span className="num on">{String(active + 1).padStart(2, '0')}</span>
+        <span className="dots-line">
+          {SLIDES.map((_, i) => (
+            <button
+              key={i}
+              className={i <= active ? 'fill' : ''}
+              onClick={() => setActive(i)}
+              aria-label={`Go to slide ${i + 1}`}
+            />
+          ))}
+        </span>
+        <span className="num">{String(SLIDES.length).padStart(2, '0')}</span>
       </div>
     </section>
   )
