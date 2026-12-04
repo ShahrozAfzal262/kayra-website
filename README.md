@@ -32,15 +32,52 @@ Then open http://localhost:5173.
 ## Project structure
 
 ```
-public/images/     Product and banner photos
+public/
+  favicon.svg            KAYRA "K" tab icon
+  images/                Product and banner photos (k1–k6, w1–w3)
+
 src/
-  components/      Shared UI: header, hero, product card, footer…
-  pages/           Home, Collection, Product, Cart, Wishlist, Account, Info
-  data.js          Products, collections, prices and page content
-  router.js        Hash-based page routing
-  store.jsx        Bag and wishlist state
-  App.jsx          Picks the page for the current URL
-  App.css          Site styles
+  main.jsx               Entry point: loads global styles and mounts <App />
+  App.jsx                Picks the page for the current URL
+
+  pages/                 One file per page, each with its own CSS
+    Home.jsx
+    Collection.jsx       #/shop/<slug>   (New Arrivals, Bridal, Formals…)
+    Product.jsx          #/product/<id>
+    Cart.jsx             #/cart
+    Wishlist.jsx         #/wishlist
+    Account.jsx          #/account
+    Info.jsx             #/page/<slug>   (Shipping, Returns, Size Guide, Contact)
+    NotFound.jsx
+
+  components/
+    layout/              TopBar, Header, Footer, PageBanner
+    home/                Hero, Features, Categories, NewArrivals, Newsletter
+    product/             ProductCard, ProductGrid
+    ui/                  Icon, EmptyState, QuantityStepper, Toast
+
+  data/                  All site content — edit these to change the store
+    products.js          Products: name, price, photo, category, details
+    collections.js       Shop pages: title, banner photo, which products show
+    home.js              Hero slides, features row, category cards, featured arrivals
+    navigation.js        Main menu
+    pages.js             Help pages and banner photos for bag / wishlist / account
+    shop.js              Sizes and shipping rules
+
+  router/                useRoute (reads the URL) and paths (builds every link)
+  store/                 Bag and wishlist, saved in the browser
+  utils/                 Price formatting and image paths
+  styles/global.css      Colours, fonts, buttons and other shared styles
 ```
 
-To change products, prices or which photo appears on a page, edit `src/data.js`.
+Each component keeps its styles in a CSS file with the same name next to it (for example `Hero.jsx` and `Hero.css`).
+
+## Common changes
+
+| To change… | Edit |
+|---|---|
+| A product's name, price or photo | `src/data/products.js` |
+| Hero slides | `SLIDES` in `src/data/home.js` |
+| A shop page's banner photo or text | `src/data/collections.js` |
+| Menu links | `src/data/navigation.js` |
+| Brand colours and fonts | `:root` in `src/styles/global.css` |

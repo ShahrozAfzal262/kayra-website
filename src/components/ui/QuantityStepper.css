@@ -1,0 +1,22 @@
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+}
+
+.stepper button {
+  width: 40px;
+  height: 44px;
+  border: 0;
+  background: none;
+  font-size: 18px;
+  color: var(--brown-900);
+}
+
+.stepper span {
+  min-width: 24px;
+  text-align: center;
+  font-size: 14px;
+}

@@ -1,0 +1,128 @@
+/* Brown header card on every inner page, with that page's photo on the right */
+.banner {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  color: #fff;
+  padding: 128px 64px 52px;
+  background:
+    radial-gradient(60% 120% at 85% 20%, #c98d4f 0%, rgba(201, 141, 79, 0) 70%),
+    linear-gradient(110deg, #5a3520 0%, #8a5531 55%, #a86d3c 100%);
+}
+
+.banner.has-image {
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* ---------- Text ---------- */
+.banner-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.banner.has-image .banner-copy {
+  max-width: 48%;
+}
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  opacity: 0.8;
+}
+
+.crumbs i {
+  font-style: normal;
+  margin-right: 8px;
+  opacity: 0.6;
+}
+
+.crumbs a:hover {
+  text-decoration: underline;
+}
+
+.banner h1 {
+  margin: 14px 0 8px;
+  font-size: clamp(36px, 4.6vw, 60px);
+  line-height: 1.08;
+}
+
+.banner p {
+  margin: 0;
+  max-width: 520px;
+  font-size: 15px;
+  font-weight: 300;
+  opacity: 0.85;
+}
+
+/* ---------- Photo ---------- */
+.banner-media {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 56%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 32%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 32%);
+  animation: banner-in 0.9s ease both;
+}
+
+.banner-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 2%;
+}
+
+/* Photos with a side collage (k5): zoom past it */
+.banner-media img.crop-right {
+  width: 136%;
+  max-width: none;
+  margin-left: -3%;
+  object-position: left 6%;
+}
+
+.banner-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(55% 80% at 50% 45%, rgba(140, 86, 48, 0) 45%, rgba(140, 86, 48, 0.55) 100%),
+    linear-gradient(180deg, rgba(58, 36, 22, 0.5) 0%, rgba(58, 36, 22, 0) 30%),
+    rgba(150, 90, 45, 0.12);
+}
+
+@keyframes banner-in {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 680px) {
+  .banner {
+    padding: 100px 24px 36px;
+    border-radius: 22px;
+  }
+  .banner.has-image {
+    min-height: 380px;
+  }
+  .banner.has-image .banner-copy {
+    max-width: none;
+  }
+  .banner-media {
+    width: 100%;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .banner-media::after {
+    background: linear-gradient(0deg, rgba(58, 30, 16, 0.92) 0%, rgba(58, 30, 16, 0.5) 50%, rgba(58, 30, 16, 0.2) 100%);
+  }
+}

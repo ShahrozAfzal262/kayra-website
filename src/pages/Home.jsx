@@ -1,8 +1,8 @@
-import Hero from '../components/Hero'
-import Features from '../components/Features'
-import Categories from '../components/Categories'
-import Arrivals from '../components/Arrivals'
-import Newsletter from '../components/Newsletter'
+import Hero from '../components/home/Hero'
+import Features from '../components/home/Features'
+import Categories from '../components/home/Categories'
+import NewArrivals from '../components/home/NewArrivals'
+import Newsletter from '../components/home/Newsletter'
 
 function Home({ path }) {
   return (
@@ -10,7 +10,7 @@ function Home({ path }) {
       <Hero path={path} />
       <Features />
       <Categories />
-      <Arrivals />
+      <NewArrivals />
       <Newsletter />
     </>
   )

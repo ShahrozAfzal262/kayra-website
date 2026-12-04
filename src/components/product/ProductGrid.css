@@ -1,0 +1,21 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px 20px;
+}
+
+/* Spacing when the grid is the main content of a page */
+.product-grid.padded {
+  padding: 24px 0 72px;
+}
+
+.product-grid.padded-top {
+  padding: 40px 0 72px;
+}
+
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 12px;
+  }
+}

@@ -1,0 +1,49 @@
+.account {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 48px 0 80px;
+}
+
+.account h2 {
+  font-size: 32px;
+}
+
+.account > p {
+  color: var(--muted);
+  margin: 8px 0 28px;
+}
+
+.account a {
+  text-decoration: underline;
+}
+
+.account form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.account label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.account input {
+  font: inherit;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.account input:focus {
+  outline: 2px solid var(--brown-500);
+  outline-offset: -1px;
+}
+
+.account .btn {
+  justify-content: center;
+}

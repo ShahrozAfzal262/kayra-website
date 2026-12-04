@@ -1,5 +1,5 @@
-import TopBar from './components/TopBar'
-import Footer from './components/Footer'
+import TopBar from './components/layout/TopBar'
+import Footer from './components/layout/Footer'
 import Home from './pages/Home'
 import Collection from './pages/Collection'
 import Product from './pages/Product'
@@ -8,10 +8,10 @@ import Wishlist from './pages/Wishlist'
 import Account from './pages/Account'
 import Info from './pages/Info'
 import NotFound from './pages/NotFound'
-import { useRoute } from './router'
-import { StoreProvider } from './store'
-import './App.css'
+import StoreProvider from './store/StoreProvider'
+import { useRoute } from './router/useRoute'
 
+// Picks the page for the current URL, e.g. "/shop/bridal" -> <Collection slug="bridal" />
 function Page({ path }) {
   const [, section = '', param] = path.split('/')
 

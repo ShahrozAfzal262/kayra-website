@@ -1,0 +1,193 @@
+/* ==========================================================
+   Global styles: design tokens, base elements and the few
+   utility classes shared across many components.
+   Component styles live next to each component.
+   ========================================================== */
+
+:root {
+  --cream: #fbf4ec;
+  --cream-2: #f5e9dc;
+  --brown-900: #3a2416;
+  --brown-700: #6b4429;
+  --brown-500: #a06a3f;
+  --gold: #d9a441;
+  --mustard: #e0a526;
+  --mustard-dark: #c98d14;
+  --ink: #221a14;
+  --muted: #7d6b5d;
+  --line: #eadccd;
+  --sale: #c0532f;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: clip;
+  margin: 0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  margin: 0;
+}
+
+/* ---------- Page container ---------- */
+.page {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Brand ---------- */
+.logo {
+  font-family: var(--serif);
+  font-size: 26px;
+  letter-spacing: 0.18em;
+}
+
+.kicker {
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--brown-500);
+  font-weight: 600;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-light {
+  background: #fff;
+  color: var(--brown-900);
+}
+
+.btn-ghost {
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #fff;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.btn-dark {
+  background: var(--brown-900);
+  color: #fff;
+  border: 0;
+}
+
+.btn-dark:hover {
+  background: var(--brown-700);
+}
+
+.grow {
+  flex: 1;
+  justify-content: center;
+}
+
+.icon-btn {
+  width: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--brown-900);
+  display: grid;
+  place-items: center;
+}
+
+.icon-btn.on {
+  color: var(--sale);
+}
+
+.icon-btn.on svg {
+  fill: currentColor;
+}
+
+/* ---------- Chips (filter pills) ---------- */
+.chip {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #fff;
+  font-size: 13px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.chip:hover {
+  border-color: var(--brown-500);
+}
+
+.chip.on {
+  background: var(--brown-900);
+  border-color: var(--brown-900);
+  color: #fff;
+}
+
+/* ---------- Confirmation text ---------- */
+.thanks {
+  line-height: 1.7;
+}
+
+.thanks a {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 680px) {
+  .page {
+    padding: 0 12px;
+  }
+  .btn {
+    padding: 12px 18px;
+  }
+  .hide-sm {
+    display: none !important;
+  }
+}

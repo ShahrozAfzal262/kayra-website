@@ -1,0 +1,89 @@
+.categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 40px 0 20px;
+}
+
+.cat {
+  position: relative;
+  aspect-ratio: 6 / 5;
+  min-width: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.cat img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 8%;
+  transition: transform 0.8s ease;
+}
+
+.cat:hover img {
+  transform: scale(1.06);
+}
+
+/* Dark fade at the bottom so the label stays readable */
+.cat::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(34, 20, 12, 0.75) 0%, rgba(34, 20, 12, 0) 50%);
+}
+
+.cat-label {
+  position: absolute;
+  z-index: 1;
+  left: 20px;
+  bottom: 18px;
+}
+
+.cat-label h3 {
+  font-size: 26px;
+  font-style: italic;
+}
+
+.cat-label span {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.cat-arrow {
+  position: absolute;
+  z-index: 1;
+  right: 16px;
+  bottom: 20px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--brown-900);
+  display: grid;
+  place-items: center;
+  transition: transform 0.3s;
+}
+
+.cat:hover .cat-arrow {
+  transform: rotate(45deg);
+}
+
+@media (max-width: 900px) {
+  .categories {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .categories {
+    gap: 12px;
+  }
+  .cat-label h3 {
+    font-size: 20px;
+  }
+  .cat-arrow {
+    display: none;
+  }
+}

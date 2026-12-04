@@ -1,0 +1,13 @@
+.empty {
+  text-align: center;
+  padding: 80px 20px 96px;
+}
+
+.empty h2 {
+  font-size: 32px;
+}
+
+.empty p {
+  color: var(--muted);
+  margin: 10px 0 28px;
+}

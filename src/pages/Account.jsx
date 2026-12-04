@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import PageBanner from '../components/PageBanner'
-import { PAGE_IMAGES } from '../data'
-import { to } from '../router'
+import PageBanner from '../components/layout/PageBanner'
+import { PAGE_IMAGES } from '../data/pages'
+import { to } from '../router/paths'
+import './Account.css'
 
 function Account({ path }) {
   const [sent, setSent] = useState(false)

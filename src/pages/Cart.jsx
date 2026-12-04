@@ -1,9 +1,15 @@
 import { useState } from 'react'
-import PageBanner from '../components/PageBanner'
-import Icon from '../components/Icon'
-import { FREE_SHIPPING_FROM, PAGE_IMAGES, SHIPPING_FEE, findProduct, formatPrice } from '../data'
-import { to } from '../router'
-import { useStore } from '../storeContext'
+import PageBanner from '../components/layout/PageBanner'
+import EmptyState from '../components/ui/EmptyState'
+import QuantityStepper from '../components/ui/QuantityStepper'
+import Icon from '../components/ui/Icon'
+import { findProduct } from '../data/products'
+import { PAGE_IMAGES } from '../data/pages'
+import { FREE_SHIPPING_FROM, SHIPPING_FEE } from '../data/shop'
+import { formatPrice } from '../utils/format'
+import { to } from '../router/paths'
+import { useStore } from '../store/StoreContext'
+import './Cart.css'
 
 function Cart({ path }) {
   const { cart, setQty } = useStore()
@@ -17,11 +23,9 @@ function Cart({ path }) {
       <PageBanner path={path} image={PAGE_IMAGES.cart} title="Your Bag" crumbs={[{ label: 'Bag' }]} />
 
       {lines.length === 0 ? (
-        <div className="empty">
-          <h2>Your bag is empty</h2>
-          <p>Looks like you haven't added anything yet.</p>
+        <EmptyState title="Your bag is empty" text="Looks like you haven't added anything yet.">
           <a href={to.shop('new-arrivals')} className="btn btn-dark">Shop New Arrivals <Icon name="arrow" size={16} /></a>
-        </div>
+        </EmptyState>
       ) : (
         <section className="cart">
           <div className="cart-lines">
@@ -35,11 +39,7 @@ function Cart({ path }) {
                   <span>Size: {size}</span>
                   <strong>{formatPrice(p.price)}</strong>
                 </div>
-                <div className="stepper">
-                  <button onClick={() => setQty(p.id, size, qty - 1)} aria-label="Decrease quantity">−</button>
-                  <span>{qty}</span>
-                  <button onClick={() => setQty(p.id, size, qty + 1)} aria-label="Increase quantity">+</button>
-                </div>
+                <QuantityStepper value={qty} min={0} onChange={(q) => setQty(p.id, size, q)} />
                 <strong className="cart-total">{formatPrice(p.price * qty)}</strong>
                 <button className="remove" onClick={() => setQty(p.id, size, 0)} aria-label="Remove item">
                   <Icon name="close" size={16} />

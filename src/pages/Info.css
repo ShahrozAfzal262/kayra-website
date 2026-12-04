@@ -1,0 +1,18 @@
+.info {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 0 80px;
+}
+
+.info p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 16px;
+}
+
+.info-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 36px;
+}

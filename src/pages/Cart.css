@@ -1,0 +1,146 @@
+.cart {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 40px;
+  align-items: start;
+  padding: 40px 0 72px;
+}
+
+/* ---------- Items ---------- */
+.cart-line {
+  display: grid;
+  grid-template-columns: 96px 1fr auto auto auto;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.cart-thumb {
+  display: block;
+  aspect-ratio: 3 / 4;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--cream-2);
+}
+
+.cart-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.cart-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.cart-meta h3 {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.cart-meta strong {
+  color: var(--ink);
+}
+
+.cart-total {
+  min-width: 100px;
+  text-align: right;
+}
+
+.remove {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+}
+
+.remove:hover {
+  color: var(--sale);
+}
+
+/* ---------- Order summary ---------- */
+.summary {
+  position: sticky;
+  top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.summary h2 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.summary > div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.summary small {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.summary small a {
+  text-decoration: underline;
+}
+
+.summary-total {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.continue {
+  text-align: center;
+  font-size: 13px;
+  color: var(--brown-500);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .cart {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 680px) {
+  .cart-line {
+    grid-template-columns: 80px 1fr auto;
+    gap: 12px 14px;
+  }
+  .cart-line .stepper {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .cart-total {
+    grid-column: 3;
+    grid-row: 2;
+    min-width: 0;
+  }
+  .remove {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}

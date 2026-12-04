@@ -1,11 +1,16 @@
 import { useEffect, useState } from 'react'
-import PageBanner from '../components/PageBanner'
-import ProductCard from '../components/ProductCard'
-import Icon from '../components/Icon'
+import PageBanner from '../components/layout/PageBanner'
+import ProductGrid from '../components/product/ProductGrid'
+import QuantityStepper from '../components/ui/QuantityStepper'
+import Icon from '../components/ui/Icon'
 import NotFound from './NotFound'
-import { COLLECTIONS, PRODUCTS, SIZES, discountOf, findProduct, formatPrice } from '../data'
-import { to } from '../router'
-import { useStore } from '../storeContext'
+import { COLLECTIONS } from '../data/collections'
+import { PRODUCTS, findProduct } from '../data/products'
+import { SIZES } from '../data/shop'
+import { discountOf, formatPrice } from '../utils/format'
+import { to } from '../router/paths'
+import { useStore } from '../store/StoreContext'
+import './Product.css'
 
 function Product({ id, path }) {
   const [size, setSize] = useState('M')
@@ -14,6 +19,7 @@ function Product({ id, path }) {
   const { wish, toggleWish, addToCart } = useStore()
   const p = findProduct(id)
 
+  // Full-screen image: close on Escape and stop the page scrolling behind it
   useEffect(() => {
     if (!zoom) return
     const onKey = (e) => e.key === 'Escape' && setZoom(false)
@@ -40,7 +46,6 @@ function Product({ id, path }) {
         path={path}
         title={p.name}
         image={p.image}
-        cropRight={p.cropRight}
         crumbs={[
           { label: COLLECTIONS[mainTag].title, href: to.shop(mainTag) },
           { label: p.name },
@@ -73,11 +78,7 @@ function Product({ id, path }) {
           </div>
 
           <div className="pdp-actions">
-            <div className="stepper">
-              <button onClick={() => setQty(Math.max(1, qty - 1))} aria-label="Decrease quantity">−</button>
-              <span>{qty}</span>
-              <button onClick={() => setQty(qty + 1)} aria-label="Increase quantity">+</button>
-            </div>
+            <QuantityStepper value={qty} onChange={setQty} />
             <button className="btn btn-dark grow" onClick={() => addToCart(p.id, size, qty)}>
               Add to Bag <Icon name="bag" size={16} />
             </button>
@@ -101,9 +102,7 @@ function Product({ id, path }) {
 
       <section className="related">
         <h2>You May Also Like</h2>
-        <div className="grid">
-          {related.map((r) => <ProductCard key={r.id} product={r} />)}
-        </div>
+        <ProductGrid products={related} spacing="padded" />
       </section>
 
       {zoom && (

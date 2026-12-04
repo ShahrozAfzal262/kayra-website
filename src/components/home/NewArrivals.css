@@ -1,0 +1,38 @@
+.arrivals {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 36px;
+  padding: 60px 0;
+}
+
+.arrivals > * {
+  min-width: 0;
+}
+
+.arrivals-intro h2 {
+  font-size: 52px;
+  line-height: 1.05;
+  margin: 14px 0 16px;
+}
+
+.arrivals-intro p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 28px;
+}
+
+@media (max-width: 1080px) {
+  .arrivals {
+    grid-template-columns: 1fr;
+  }
+  .arrivals-intro h2 br {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .arrivals-intro h2 {
+    font-size: 40px;
+  }
+}

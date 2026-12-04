@@ -1,0 +1,41 @@
+.topbar {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 14px 24px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+/* Haldi mustard, picked from the k2 outfit */
+.contact-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--mustard);
+  border: 1px solid var(--mustard);
+  color: var(--brown-900);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  box-shadow: 0 4px 14px rgba(224, 165, 38, 0.35);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.contact-pill:hover {
+  background: var(--mustard-dark);
+  border-color: var(--mustard-dark);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 680px) {
+  .topbar span {
+    display: none;
+  }
+}

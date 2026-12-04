@@ -1,10 +1,14 @@
 import { useState } from 'react'
-import PageBanner from '../components/PageBanner'
-import ProductCard from '../components/ProductCard'
-import Icon from '../components/Icon'
+import PageBanner from '../components/layout/PageBanner'
+import ProductGrid from '../components/product/ProductGrid'
+import EmptyState from '../components/ui/EmptyState'
+import Icon from '../components/ui/Icon'
 import NotFound from './NotFound'
-import { COLLECTIONS, NAV, PRODUCTS } from '../data'
-import { to } from '../router'
+import { COLLECTIONS } from '../data/collections'
+import { NAV } from '../data/navigation'
+import { PRODUCTS } from '../data/products'
+import { to } from '../router/paths'
+import './Collection.css'
 
 const SORTS = {
   featured: () => 0,
@@ -59,15 +63,11 @@ function Collection({ slug, path }) {
       </div>
 
       {items.length ? (
-        <div className="grid">
-          {items.map((p) => <ProductCard key={p.id} product={p} />)}
-        </div>
+        <ProductGrid products={items} spacing="padded" />
       ) : (
-        <div className="empty">
-          <h2>Nothing found</h2>
-          <p>Try a different search, or browse the full collection.</p>
+        <EmptyState title="Nothing found" text="Try a different search, or browse the full collection.">
           <a href={to.shop('all')} className="btn btn-dark">View All Products</a>
-        </div>
+        </EmptyState>
       )}
     </>
   )
