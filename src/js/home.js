@@ -15,10 +15,10 @@ export const SLIDES = [
     productId: 'emerald-gharara-set',
   },
   {
-    eyebrow: 'Nikkah & Dholki',
-    title: ['Timeless', 'Zardozi'],
-    text: 'Rich green silk with hand-worked zardozi necklines, styled with a soft organza dupatta.',
-    productId: 'zardozi-green-kurta-set',
+    eyebrow: 'Bridal Edit',
+    title: ['Heirloom', 'Bridals'],
+    text: 'Deep mehroon velvet hand-finished with zardozi, dabka and sequins, for your most special day.',
+    productId: 'mehroon-velvet-bridal-gharara',
   },
 ]
 
