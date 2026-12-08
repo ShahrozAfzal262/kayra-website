@@ -9,10 +9,10 @@ export const SLIDES = [
     productId: 'haldi-mustard-sharara',
   },
   {
-    eyebrow: 'Mehndi Edit',
-    title: ['Colours of', 'Mehndi'],
-    text: 'Emerald raw silk with a vibrant patchwork hem and a fringed yellow dupatta, full of festive colour.',
-    productId: 'emerald-gharara-set',
+    eyebrow: 'Evening Edit',
+    title: ['Velvet', 'Evenings'],
+    text: 'Rich maroon velvet anarkalis with gold zardozi motifs and a sheer embroidered dupatta, made for winter evenings.',
+    productId: 'maroon-velvet-anarkali',
   },
   {
     eyebrow: 'Bridal Edit',
@@ -37,7 +37,7 @@ export const CATEGORIES = [
 ]
 
 export const HOME_ARRIVALS = [
-  'emerald-gharara-set',
+  'maroon-velvet-anarkali',
   'bottle-green-sharara',
   'zardozi-green-kurta-set',
   'heritage-print-kurta',
