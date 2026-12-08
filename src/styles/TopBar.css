@@ -1,6 +1,6 @@
 .topbar {
-  width: calc(100% - 48px);
-  max-width: 1272px;
+  width: calc(100% - 32px);
+  max-width: 1760px;
   margin: 0 auto;
   padding: 16px 0 14px;
   display: flex;

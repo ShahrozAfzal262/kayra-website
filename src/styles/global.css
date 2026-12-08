@@ -70,8 +70,8 @@ h3 {
    The whole site sits as one white card on a peach background,
    with the hero (or the page banner) forming its top. */
 .page {
-  width: calc(100% - 48px);
-  max-width: 1272px;
+  width: calc(100% - 32px);
+  max-width: 1760px;
   margin: 0 auto 40px;
   padding-bottom: 8px;
   background: var(--paper);

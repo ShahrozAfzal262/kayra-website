@@ -1,8 +1,8 @@
 .footer {
   background: var(--brown-900);
   color: #e9dccd;
-  width: calc(100% - 48px);
-  max-width: 1272px;
+  width: calc(100% - 32px);
+  max-width: 1760px;
   margin: 0 auto 24px;
   border-radius: 28px;
   padding: 56px clamp(24px, 4vw, 56px) 24px;
